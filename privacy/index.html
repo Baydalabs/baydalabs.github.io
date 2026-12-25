@@ -66,7 +66,7 @@
     <article class="doc doc--legal">
 <h1>Privacy policy</h1>
 
-<p class="doc-meta"><span>Last updated: 11 December 2026</span><span class="sep" aria-hidden="true"> · </span><span>Version 2026-11-05</span></p>
+<p class="doc-meta"><span>Last updated: 25 December 2026</span><span class="sep" aria-hidden="true"> · </span><span>Version 2026-11-05</span></p>
 
 <p>Bayda is a training, running and nutrition tracker for iOS. This policy describes exactly what it stores, where, for how long, and on what legal basis. It is written against the app’s actual database schema rather than from a template. Every category below corresponds to a real table.</p>
 
@@ -95,7 +95,7 @@
 <tr><td>Estimates a plate of food from a photo (the AI food scan)</td><td>Your consent, <span class="nw">Article 6(1)(a)</span> and <span class="nw">Article 9(2)(a)</span>, asked before the first photo is sent</td></tr>
 <tr><td>Sends push notifications</td><td>Your consent, <span class="nw">Article 6(1)(a)</span>: the notification permission on your phone</td></tr>
 <tr><td>Keeps the service secure and fair: rate limits, reports and moderation, refusing blocked words in comments and names, diagnostic logs and crash reports, the check for a newer build</td><td>Legitimate interests, <span class="nw">Article 6(1)(f)</span>: keeping Bayda safe, working and free of abuse. You can object, see <em>Your rights</em></td></tr>
-<tr><td>Answers a message you send through the contact form on bayda-app.com or by email</td><td>Legitimate interests, <span class="nw">Article 6(1)(f)</span>: answering you. When the message is about your account or a purchase, contract, <span class="nw">Article 6(1)(b)</span></td></tr>
+<tr><td>Answers a message you send through the feedback form in the app, the contact form on bayda-app.com or by email</td><td>Legitimate interests, <span class="nw">Article 6(1)(f)</span>: answering you. When the message is about your account or a purchase, contract, <span class="nw">Article 6(1)(b)</span></td></tr>
 <tr><td>Keeps a deletion receipt, and answers your requests</td><td>Legitimate interests, <span class="nw">Article 6(1)(f)</span>, to prove an erasure was done, and legal obligation, <span class="nw">Article 6(1)(c)</span>, to answer your rights requests</td></tr>
 </tbody>
 </table></div>
@@ -354,6 +354,10 @@
 
 <p>You can report a workout, a comment or an account, choosing a reason and, if you like, adding a note. Bayda stores the report, what it referred to, the reason, your note and who sent it, so it can be reviewed by a person. The account reported is not told who reported it. You can block the account in the same step; see <em>Training you choose to share</em>.</p>
 
+<h3>Feedback you send from the app</h3>
+
+<p>From version 1.2, you can tell us what you like, what to improve or what is not working with a form in the app. When you send it, your message, the subject you chose, a screenshot if you added one, and your Bayda and iOS versions go to a Bayda server function (Supabase, in the EU), which emails them to <a href="mailto:contact@bayda-app.com">contact@bayda-app.com</a> and keeps no copy. <strong>Your email address is included only if you leave <em>Reply to me</em> on</strong>, so that we can answer you. To stop abuse, the function counts the messages from each account for up to an hour, in its memory only. The email is kept in Bayda’s mailbox, which Combell hosts in Belgium, and is used only to answer you and to improve Bayda. It is deleted once the matter is closed, and at the latest 12 months after your last message. Look at a screenshot before you add it: it shows us whatever is on it.</p>
+
 <h3>Moderation and blocked words</h3>
 
 <p>Comments, display names and usernames that contain a word on a blocklist are <strong>refused automatically</strong> when you try to save them, and you are told so. The check runs in Bayda’s database, on the text you write and nowhere else; a refused text is not stored. It is a floor and not a moderator: it will not catch everything, which is why reports and blocking stay. A person reviews reports.</p>
@@ -390,7 +394,7 @@
 <thead><tr><th>Service</th><th>What it does for Bayda</th><th>Data it handles</th><th>Where</th><th>Safeguard</th></tr></thead>
 <tbody>
 <tr><td><strong>Supabase, Inc.</strong> (on Amazon Web Services)</td><td>Database, sign-in sessions, file storage, server functions</td><td>Everything stored in your account: profile, training, routes, food diary, weigh-ins, targets, photos, notifications, push tokens, your Bayda Pro status and, if you connect Garmin Connect, your Garmin keys and the activity files Garmin sends until they are read</td><td>Stored in the EU (Ireland). Some Supabase support and security staff and subprocessors are in the United States</td><td>Supabase’s Data Processing Addendum, which includes the EU Standard Contractual Clauses (<a href="https://supabase.com/legal/dpa">supabase.com/legal/dpa</a>)</td></tr>
-<tr><td><strong>Combell NV</strong></td><td>Hosts the mailbox <a href="mailto:contact@bayda-app.com">contact@bayda-app.com</a>, where messages from the contact form and email to Bayda arrive</td><td>Your name, email address and what you wrote</td><td>EU (Belgium)</td><td>Combell’s data processing terms, part of its general terms of service</td></tr>
+<tr><td><strong>Combell NV</strong></td><td>Hosts the mailbox <a href="mailto:contact@bayda-app.com">contact@bayda-app.com</a>, where messages from the feedback form, the contact form and email to Bayda arrive</td><td>Your name and email address if you gave them, what you wrote, and a screenshot if you added one</td><td>EU (Belgium)</td><td>Combell’s data processing terms, part of its general terms of service</td></tr>
 <tr><td><strong>RevenueCat, Inc.</strong></td><td>Checks your Bayda Pro purchases with Apple and tells our server when your Pro status changes</td><td>Your Bayda account identifier (never your email or name), your purchase history for Bayda from Apple, and the app, iOS and device details and IP address its SDK sends</td><td>United States</td><td>RevenueCat’s Data Processing Addendum, which includes the EU Standard Contractual Clauses (<a href="https://www.revenuecat.com/dpa">revenuecat.com/dpa</a>)</td></tr>
 <tr><td><strong>Anthropic</strong> (makes the Claude AI models)</td><td>Recognises foods and estimates amounts when you use the AI food scan</td><td>The one photo you scan, made smaller and stripped of location, camera and time, and your phone’s language. No name, account or identifier</td><td>United States</td><td>Anthropic’s Data Processing Addendum with the Standard Contractual Clauses, Modules 2 and 3 (<a href="https://www.anthropic.com/legal/data-processing-addendum">anthropic.com/legal/data-processing-addendum</a>). Anthropic does not train on it and deletes it within 30 days. A photo flagged for misuse may be kept up to 2 years, and trust and safety scores up to 7 years</td></tr>
 </tbody>
@@ -464,7 +468,7 @@
 <tr><td>Markers that keep a replaced Apple Health copy from being imported again</td><td>While the account exists, and deleted with it</td></tr>
 <tr><td>Supabase’s own platform logs, which include IP addresses</td><td>As long as Supabase keeps them under its own policy. Bayda cannot shorten that</td></tr>
 <tr><td>Messages to <a href="mailto:contact@bayda-app.com">contact@bayda-app.com</a> about your rights</td><td>3 years, to show the request was answered</td></tr>
-<tr><td>Other messages, from the contact form on bayda-app.com or by email</td><td>Until the matter is closed, and at most 12 months after your last message</td></tr>
+<tr><td>Other messages, from the feedback form in the app, the contact form on bayda-app.com or by email</td><td>Until the matter is closed, and at most 12 months after your last message</td></tr>
 </tbody>
 </table></div>
 
