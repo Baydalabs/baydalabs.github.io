@@ -94,6 +94,7 @@
 <tr><td>Sells and runs Bayda Pro: the purchase through Apple, keeping your Pro status, showing the PRO badge, the trial reminder on your phone</td><td>Contract, <span class="nw">Article 6(1)(b)</span>: providing Bayda, which includes offering Bayda Pro and checking whether you have it, and the purchase you chose if you buy it</td></tr>
 <tr><td>Estimates a plate of food from a photo (the AI food scan)</td><td>Your consent, <span class="nw">Article 6(1)(a)</span> and <span class="nw">Article 9(2)(a)</span>, asked before the first photo is sent</td></tr>
 <tr><td>Sends push notifications</td><td>Your consent, <span class="nw">Article 6(1)(a)</span>: the notification permission on your phone</td></tr>
+<tr><td>Counts which screens and features are used, if you say yes (usage data)</td><td>Your consent, <span class="nw">Article 6(1)(a)</span>, asked during setup or once in the app, and off unless you say yes (see <em>Usage data</em> below)</td></tr>
 <tr><td>Keeps the service secure and fair: rate limits, reports and moderation, refusing blocked words in comments and names, diagnostic logs and crash reports, the check for a newer build</td><td>Legitimate interests, <span class="nw">Article 6(1)(f)</span>: keeping Bayda safe, working and free of abuse. You can object, see <em>Your rights</em></td></tr>
 <tr><td>Answers a message you send through the feedback form in the app, the contact form on bayda-app.com or by email</td><td>Legitimate interests, <span class="nw">Article 6(1)(f)</span>: answering you. When the message is about your account or a purchase, contract, <span class="nw">Article 6(1)(b)</span></td></tr>
 <tr><td>Keeps a deletion receipt, and answers your requests</td><td>Legitimate interests, <span class="nw">Article 6(1)(f)</span>, to prove an erasure was done, and legal obligation, <span class="nw">Article 6(1)(c)</span>, to answer your rights requests</td></tr>
@@ -106,7 +107,7 @@
 
 <p>Only your <strong>username</strong> is required, together with the Apple or Google sign-in itself. A username is how other people find you. Every other field in Bayda is optional: your display name, picture, height, date of birth, sex, goals, photos and the rest. Leaving a field out only means a feature that needs it, such as a calorie estimate, cannot work.</p>
 
-<p>Your <strong>consent to process health data is required to use Bayda</strong>, because storing and working with that data is the service itself (<span class="nw">Article 7(4)</span>). If you do not agree on the consent screen, you cannot use the app. Showing your heart rate to others, the AI food scan and push notifications are not required.</p>
+<p>Your <strong>consent to process health data is required to use Bayda</strong>, because storing and working with that data is the service itself (<span class="nw">Article 7(4)</span>). If you do not agree on the consent screen, you cannot use the app. Showing your heart rate to others, the AI food scan, usage data and push notifications are not required.</p>
 
 <hr>
 
@@ -350,6 +351,18 @@
 
 <p><strong>The app version you last used.</strong> Each time you open Bayda or sign in, your account records the app version and build number, your iOS version and when that was, overwriting the previous record (one record per account). We use it to know which version each account runs, so a fault can be matched to a build and testers can be told when a fix reaches them; this is Bayda’s legitimate interest. It holds nothing else, only you can read it through the app, it is included in your data export, and it is deleted with your account.</p>
 
+<h3>Usage data, if you say yes</h3>
+
+<p>Bayda asks whether it may count how the app is used. <strong>It is off unless you say yes, and Bayda works exactly the same if you say no.</strong> This is separate from the health data consent.</p>
+
+<p>If you say yes, the app counts that something happened: that the app was opened, which tab was visited, which setup card was reached, that a workout was saved, that an activity was saved and whether it was a run, walk, ride or something else, that a meal was logged and how (not what you ate), that the Bayda Pro page was opened (and from where) or closed, that a free trial started or a plan was bought (and which one), that Garmin or Apple Health was connected, and that a review was asked for. Each count carries a random number made on your phone, the time, a random number for that visit, the app and iOS versions and the kind of device.</p>
+
+<p>It never holds your name, username, email or Bayda account identifier, what you ate, your weight, distances, heart rate or other health data, places, or anything you type. Screens are not recorded.</p>
+
+<p>The counts go to <strong>PostHog</strong>, a processor, which stores them in the EU. Your phone’s IP address is seen when they arrive, as with any connection, and is not stored with them. They are deleted after one year.</p>
+
+<p>You can change your answer at any time in <em>Settings, Privacy &amp; social, Usage data</em>. After a no, nothing more is sent, and counts still waiting on your phone are erased. Because the counts carry no name or account, we usually cannot tell which past ones were yours, so we cannot look them up or delete them one by one (Article 11).</p>
+
 <h3>Reports</h3>
 
 <p>You can report a workout, a comment or an account, choosing a reason and, if you like, adding a note. Bayda stores the report, what it referred to, the reason, your note and who sent it, so it can be reviewed by a person. The account reported is not told who reported it. You can block the account in the same step; see <em>Training you choose to share</em>.</p>
@@ -375,7 +388,7 @@
 
 <ul>
 <li>No advertising, and no advertising identifiers.</li>
-<li>No third-party analytics or tracking SDKs. RevenueCat’s SDK is in the app only to handle Bayda Pro purchases, and is not used for tracking or advertising.</li>
+<li>No tracking across other companies’ apps or websites. RevenueCat’s SDK is in the app only to handle Bayda Pro purchases, and PostHog’s only to count usage if you say yes. Neither is used for tracking or advertising.</li>
 <li>Your data is never sold, rented, or shared with advertisers or data brokers.</li>
 <li>No email/password accounts: sign-in is Apple or Google only, so Bayda never handles a password.</li>
 </ul>
@@ -396,6 +409,7 @@
 <tr><td><strong>Supabase, Inc.</strong> (on Amazon Web Services)</td><td>Database, sign-in sessions, file storage, server functions</td><td>Everything stored in your account: profile, training, routes, food diary, weigh-ins, targets, photos, notifications, push tokens, your Bayda Pro status and, if you connect Garmin Connect, your Garmin keys and the activity files Garmin sends until they are read</td><td>Stored in the EU (Ireland). Some Supabase support and security staff and subprocessors are in the United States</td><td>Supabase’s Data Processing Addendum, which includes the EU Standard Contractual Clauses (<a href="https://supabase.com/legal/dpa">supabase.com/legal/dpa</a>)</td></tr>
 <tr><td><strong>Combell NV</strong></td><td>Hosts the mailbox <a href="mailto:contact@bayda-app.com">contact@bayda-app.com</a>, where messages from the feedback form, the contact form and email to Bayda arrive</td><td>Your name and email address if you gave them, what you wrote, and a screenshot if you added one</td><td>EU (Belgium)</td><td>Combell’s data processing terms, part of its general terms of service</td></tr>
 <tr><td><strong>RevenueCat, Inc.</strong></td><td>Checks your Bayda Pro purchases with Apple and tells our server when your Pro status changes</td><td>Your Bayda account identifier (never your email or name), your purchase history for Bayda from Apple, and the app, iOS and device details and IP address its SDK sends</td><td>United States</td><td>RevenueCat’s Data Processing Addendum, which includes the EU Standard Contractual Clauses (<a href="https://www.revenuecat.com/dpa">revenuecat.com/dpa</a>)</td></tr>
+<tr><td><strong>PostHog, Inc.</strong></td><td>Counts which screens and features are used, only if you say yes to usage data</td><td>The usage counts described under <em>Usage data</em>, with a random number instead of your account. Your IP address when they arrive, not stored with them</td><td>Stored in the EU. PostHog’s staff and some of its subprocessors may process it in the United States and other countries</td><td>PostHog’s Data Processing Agreement, which includes the EU Standard Contractual Clauses</td></tr>
 <tr><td><strong>Anthropic</strong> (makes the Claude AI models)</td><td>Recognises foods and estimates amounts when you use the AI food scan</td><td>The one photo you scan, made smaller and stripped of location, camera and time, and your phone’s language. No name, account or identifier</td><td>United States</td><td>Anthropic’s Data Processing Addendum with the Standard Contractual Clauses, Modules 2 and 3 (<a href="https://www.anthropic.com/legal/data-processing-addendum">anthropic.com/legal/data-processing-addendum</a>). Anthropic does not train on it and deletes it within 30 days. A photo flagged for misuse may be kept up to 2 years, and trust and safety scores up to 7 years</td></tr>
 </tbody>
 </table></div>
@@ -434,10 +448,11 @@
 <li><strong>Anthropic.</strong> The food photo you scan is processed in the United States.</li>
 <li><strong>Supabase.</strong> Its support and security staff, and some of its subprocessors, may reach data from the United States.</li>
 <li><strong>RevenueCat.</strong> Each time the app opens, it asks RevenueCat whether your account has Bayda Pro, so your Bayda account identifier, your IP address and device details are processed in the United States whether or not you buy. If you buy Bayda Pro, so is your purchase history.</li>
+<li><strong>PostHog.</strong> Only if you say yes to usage data. The counts are stored in the EU, but PostHog’s staff and some of its subprocessors may process them in the United States and other countries.</li>
 <li><strong>Apple, Google, GIPHY and GitHub.</strong> These companies operate worldwide.</li>
 </ul>
 
-<p>For the processors (Supabase, Anthropic and RevenueCat) the transfer is covered by the European Commission’s <strong>Standard Contractual Clauses</strong>, which are part of their data processing agreements. Apple, Google, Garmin, GIPHY and GitHub are responsible for their own transfers; where a US company is certified under the EU-US Data Privacy Framework, that adequacy decision applies as well. You can ask for a copy of the safeguards at <a href="mailto:contact@bayda-app.com">contact@bayda-app.com</a>.</p>
+<p>For the processors (Supabase, Anthropic, RevenueCat and PostHog) the transfer is covered by the European Commission’s <strong>Standard Contractual Clauses</strong>, which are part of their data processing agreements. Apple, Google, Garmin, GIPHY and GitHub are responsible for their own transfers; where a US company is certified under the EU-US Data Privacy Framework, that adequacy decision applies as well. You can ask for a copy of the safeguards at <a href="mailto:contact@bayda-app.com">contact@bayda-app.com</a>.</p>
 
 <hr>
 
@@ -451,6 +466,7 @@
 <tr><td>Your account data: profile, training, routes, food diary, weight, targets, photos, follows, comments, likes</td><td>While the account exists</td></tr>
 <tr><td>Recording logs and background-import logs (diagnostic logs)</td><td>90 days, or until you delete the activity or the account if that is sooner</td></tr>
 <tr><td>Crash and hang reports</td><td>90 days</td></tr>
+<tr><td>Usage counts, if you said yes</td><td>1 year</td></tr>
 <tr><td>Notifications you have read</td><td>12 months. Unread ones are kept until you read them</td></tr>
 <tr><td>Reports about a post, comment or account, once closed</td><td>12 months after closing. A report about an account that is later deleted keeps that account’s identifier and the reporter’s note until then</td></tr>
 <tr><td>Deletion receipts</td><td>3 years (see <em>Deleting your account</em>)</td></tr>
@@ -516,6 +532,7 @@
 <li><strong>@mentions.</strong> If someone wrote your username in a comment, that text stays inside their comment. It is theirs.</li>
 <li><strong>Other people’s phones</strong> may keep a cached copy of your profile until their next refresh.</li>
 <li><strong>Backups.</strong> Bayda’s backups are taken every night. A backup taken before the deletion still holds your data until it ages out, 30 days after it was made, so your data leaves the backups when the last backup that holds it expires.</li>
+<li><strong>Usage counts, if you said yes to them.</strong> They carry a random number and not your account, so they cannot be matched to you, and they are deleted after one year. The random number itself is removed from the phone you delete the account on.</li>
 <li><strong>Supabase’s platform logs</strong> keep IP addresses for as long as Supabase’s own policy says.</li>
 </ul>
 
